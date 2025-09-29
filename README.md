@@ -1,4 +1,4 @@
-# Data Science Portfolio (Upwork)
+# Data Science Portfolio 
 
 Este portfolio incluye proyectos reproducibles con datasets (sintéticos o de ejemplo), notebooks y reportes.
 Cada carpeta sigue una estructura consistente y fácil de entender para clientes.
